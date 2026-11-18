@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: indicator-bluetooth\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-11 22:33+0200\n"
-"PO-Revision-Date: 2026-07-03 10:01+0000\n"
-"Last-Translator: NooB9496 <noob9496@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-19 07:58+0000\n"
+"Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/ayatana-"
 "indicators/bluetooth-applet/pl/>\n"
 "Language: pl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Launchpad-Export-Date: 2013-01-15 05:31+0000\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
 
@@ -117,11 +117,11 @@ msgstr "Widoczny"
 #. settings section
 #: src/desktop.vala:247
 msgid "Bluetooth Settings…"
-msgstr "Ustawienia Bluetooth…"
+msgstr "Ustawienia Bluetootha…"
 
 #: src/phone.vala:45
 msgid "Bluetooth settings…"
-msgstr "Ustawienia Bluetooth…"
+msgstr "Ustawienia Bluetootha…"
 
 #: src/profile.vala:91 src/profile.vala:179
 msgid "Bluetooth"
