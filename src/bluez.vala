@@ -36,7 +36,7 @@ public class Bluez: Bluetooth, Object
     set { _powered = value; update_enabled(); }
   }
 
-  private KillSwitch killswitch = new RfKillSwitch ();
+  private KillSwitch? killswitch = null;
 
   private DBusConnection bus = null;
 
@@ -66,6 +66,14 @@ public class Bluez: Bluetooth, Object
         this.killswitch = killswitch;
         killswitch.notify["blocked"].connect (() => update_enabled());
         update_enabled ();
+      }
+    else
+      {
+        /* Our own rfkill killswitch, only if /dev/rfkill could be opened: without
+           one, try_set_enabled() sets BlueZ's Powered instead */
+        var rfkill = new RfKillSwitch ();
+        if (rfkill.is_valid ())
+          this.killswitch = rfkill;
       }
 
     name_watch_id = Bus.watch_name(BusType.SYSTEM,
